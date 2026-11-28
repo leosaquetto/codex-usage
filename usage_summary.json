@@ -100566,7 +100566,7 @@
             "title": "Gemini Models · Weekly limit",
             "kind": "weekly",
             "windowMinutes": 10080,
-            "remainingPercent": 98.81309,
+            "remainingPercent": 98.80976,
             "refreshAt": "2026-12-03T13:51:13.000Z"
           },
           {
@@ -100575,7 +100575,7 @@
             "title": "Gemini Models · 5-hour limit",
             "kind": "5h",
             "windowMinutes": 300,
-            "remainingPercent": 99.45661,
+            "remainingPercent": 99.44328,
             "refreshAt": "2026-11-29T02:27:38.000Z"
           },
           {
@@ -100585,7 +100585,7 @@
             "kind": "weekly",
             "windowMinutes": 10080,
             "remainingPercent": 100,
-            "refreshAt": "2026-12-05T22:42:25.000Z"
+            "refreshAt": "2026-12-05T22:57:30.000Z"
           },
           {
             "id": "3p-5h",
@@ -100594,7 +100594,7 @@
             "kind": "5h",
             "windowMinutes": 300,
             "remainingPercent": 100,
-            "refreshAt": "2026-11-29T03:42:25.000Z"
+            "refreshAt": "2026-11-29T03:57:30.000Z"
           }
         ],
         "models": [
@@ -100602,7 +100602,7 @@
             "id": "gemini-3-1-pro-high",
             "name": "Gemini 3.1 Pro",
             "tier": "High",
-            "remainingPercent": 98.81309,
+            "remainingPercent": 98.80976,
             "status": "ok",
             "refreshText": "Weekly reset",
             "refreshAt": "2026-12-03T13:51:13.000Z"
@@ -100611,7 +100611,7 @@
             "id": "gemini-3-1-pro-low",
             "name": "Gemini 3.1 Pro",
             "tier": "Low",
-            "remainingPercent": 99.45661,
+            "remainingPercent": 99.44328,
             "status": "ok",
             "refreshText": "5-hour reset",
             "refreshAt": "2026-11-29T02:27:38.000Z"
@@ -100634,7 +100634,7 @@
             "title": "Gemini Models · Weekly limit",
             "kind": "weekly",
             "windowMinutes": 10080,
-            "remainingPercent": 98.99667,
+            "remainingPercent": 99.48624,
             "refreshAt": "2026-12-05T21:26:39.000Z"
           },
           {
@@ -100643,7 +100643,7 @@
             "title": "Gemini Models · 5-hour limit",
             "kind": "5h",
             "windowMinutes": 300,
-            "remainingPercent": 97.42759,
+            "remainingPercent": 97.94499,
             "refreshAt": "2026-11-29T02:26:39.000Z"
           },
           {
@@ -100653,7 +100653,7 @@
             "kind": "weekly",
             "windowMinutes": 10080,
             "remainingPercent": 100,
-            "refreshAt": "2026-12-05T22:42:12.000Z"
+            "refreshAt": "2026-12-05T23:02:15.000Z"
           },
           {
             "id": "3p-5h",
@@ -100662,7 +100662,7 @@
             "kind": "5h",
             "windowMinutes": 300,
             "remainingPercent": 100,
-            "refreshAt": "2026-11-29T03:42:12.000Z"
+            "refreshAt": "2026-11-29T04:02:15.000Z"
           }
         ],
         "models": [
@@ -100670,7 +100670,7 @@
             "id": "gemini-3-1-pro-high",
             "name": "Gemini 3.1 Pro",
             "tier": "High",
-            "remainingPercent": 98.99667,
+            "remainingPercent": 99.48624,
             "status": "ok",
             "refreshText": "Weekly reset",
             "refreshAt": "2026-12-05T21:26:39.000Z"
@@ -100679,7 +100679,7 @@
             "id": "gemini-3-1-pro-low",
             "name": "Gemini 3.1 Pro",
             "tier": "Low",
-            "remainingPercent": 97.42759,
+            "remainingPercent": 97.94499,
             "status": "ok",
             "refreshText": "5-hour reset",
             "refreshAt": "2026-11-29T02:26:39.000Z"
@@ -100702,7 +100702,7 @@
             "title": "Gemini Models · Weekly limit",
             "kind": "weekly",
             "windowMinutes": 10080,
-            "remainingPercent": 99.75945,
+            "remainingPercent": 98.75612,
             "refreshAt": "2026-12-03T14:13:59.000Z"
           },
           {
@@ -100711,7 +100711,7 @@
             "title": "Gemini Models · 5-hour limit",
             "kind": "5h",
             "windowMinutes": 300,
-            "remainingPercent": 100,
+            "remainingPercent": 98.98667,
             "refreshAt": "2026-11-29T02:27:00.000Z"
           },
           {
@@ -100721,7 +100721,7 @@
             "kind": "weekly",
             "windowMinutes": 10080,
             "remainingPercent": 100,
-            "refreshAt": "2026-12-05T22:42:19.000Z"
+            "refreshAt": "2026-12-05T23:02:22.000Z"
           },
           {
             "id": "3p-5h",
@@ -100730,7 +100730,7 @@
             "kind": "5h",
             "windowMinutes": 300,
             "remainingPercent": 100,
-            "refreshAt": "2026-11-29T03:42:19.000Z"
+            "refreshAt": "2026-11-29T04:02:22.000Z"
           }
         ],
         "models": [
@@ -100738,7 +100738,7 @@
             "id": "gemini-3-1-pro-high",
             "name": "Gemini 3.1 Pro",
             "tier": "High",
-            "remainingPercent": 99.75945,
+            "remainingPercent": 98.75612,
             "status": "ok",
             "refreshText": "Weekly reset",
             "refreshAt": "2026-12-03T14:13:59.000Z"
@@ -100747,7 +100747,7 @@
             "id": "gemini-3-1-pro-low",
             "name": "Gemini 3.1 Pro",
             "tier": "Low",
-            "remainingPercent": 100,
+            "remainingPercent": 98.98667,
             "status": "ok",
             "refreshText": "5-hour reset",
             "refreshAt": "2026-11-29T02:27:00.000Z"
@@ -100789,7 +100789,7 @@
             "kind": "weekly",
             "windowMinutes": 10080,
             "remainingPercent": 100,
-            "refreshAt": "2026-12-05T22:46:49.000Z"
+            "refreshAt": "2026-12-05T23:01:46.000Z"
           },
           {
             "id": "3p-5h",
@@ -100798,7 +100798,7 @@
             "kind": "5h",
             "windowMinutes": 300,
             "remainingPercent": 100,
-            "refreshAt": "2026-11-29T03:46:49.000Z"
+            "refreshAt": "2026-11-29T04:01:46.000Z"
           }
         ],
         "models": [
@@ -100857,7 +100857,7 @@
             "kind": "weekly",
             "windowMinutes": 10080,
             "remainingPercent": 100,
-            "refreshAt": "2026-12-05T22:42:06.000Z"
+            "refreshAt": "2026-12-05T23:02:08.000Z"
           },
           {
             "id": "3p-5h",
@@ -100866,7 +100866,7 @@
             "kind": "5h",
             "windowMinutes": 300,
             "remainingPercent": 100,
-            "refreshAt": "2026-11-29T03:42:06.000Z"
+            "refreshAt": "2026-11-29T04:02:08.000Z"
           }
         ],
         "models": [
